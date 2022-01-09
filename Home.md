@@ -4,3 +4,6 @@ Welcome to the F4-DIV wiki!
 |----|----|----|----|----|
 |Prajwal shirol| kalmath plot near bustand Gajendragad-582114 | Reading , Playing cricket | 8088518372|
 |Ravi tippannavar|     | drawing, reading | 8197035420 |
+|Shakir gul| jammu & kashmir | playing cricket | 6005838906 |
+|Pruthvi kurakuri|    | writing | 7353273101 |
+|Padmashree jainar|   | reading,singing | 9380209720 |
