@@ -18,6 +18,7 @@ In an art and craft supply store , there is need for a machine which can draw mu
 |09| How much patterns you want for a minute ? | Two pattern for one minute| Constraints |
 |10| It should indicate the user after the pattern has drawn ? | Yes Please | Function |
 |11| What should be the dimensions of the bot ? | compact as possible | objective |
+
 # PROBLEM DEFINITION 
 
  To design a semi-automatic pattern drawing bot, which is able to draw multiple patterns on sticky paper, it should be light weight and portable . Cost of the machine should not exceed 4000 Rs. It should be about 3 cubic meter. And it should be weightless  . The machine should hold paper and should be able to draw one pattern per minute and should indicate the user after the pattern has been drawn.
@@ -30,12 +31,12 @@ In an art and craft supply store , there is need for a machine which can draw mu
   3. The Bot should be portable.
   4. The Bot dimensions should be compact as possible.
   
-PROBLEM DEFNITION 1:
+## PROBLEM DEFNITION 1:
    
   Design a semiautomatic multiple pattern and portable drawing bot and 
   that bot should be user friendly with compact as possible in dimensions. 
  
-IDENTIY CONSTRAINTS
+## IDENTIY CONSTRAINTS
  
   1. The bot size and weight should be within 3 cubic meter and 2KG respecively .
   2. The bot should draw two patterns per minute
@@ -44,6 +45,17 @@ IDENTIY CONSTRAINTS
   5. The bot should run on battery
 
 
-PROBLEM DEFNITION 2:
+## PROBLEM DEFNITION 2:
 
   The weight of the bot should be within 2KG with size of 3 cubic meter , which can draw multiple patterns in Multiple colors and its budget should be within 4000 RS. 
+
+## ESTABLISHING FUNCTIONS
+
+  1. The bot should draw according to the input given
+  2. The bot should be user friendly as it should work whatever the user instructs
+  3. The bot should give beep sound alert after the completion of the pattern
+  4. The bot should able to draw the draw the patterns
+
+## PROBLEM DEFNITION 3:
+
+  The bot should able to draw the pattern according to the given input their. and it should be work as user instructs at finally the bot shoud give the beep sound as alert after the completion.
