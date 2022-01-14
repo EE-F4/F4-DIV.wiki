@@ -27,4 +27,5 @@ In an art and craft supply store , there is need for a machine which can draw mu
 
   1. The Bot should be Semi-automatic.
   2. The Bot should be able to write alphabets.
-  3. The Bot should draw Multi patters with Multi colours .
+  3. 
+  4. 
