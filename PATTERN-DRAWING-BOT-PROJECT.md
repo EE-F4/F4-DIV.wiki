@@ -13,11 +13,11 @@ In an art and craft supply store , there is need for a machine which can draw mu
 |04| What should be the size of machine ? | 3 cubic meter | Constraints |
 |05| Should the machine be user friendly ? | Yes | objective |
 |06| It should draw a single pattern or multiple pattern ? | Multiple patterns | Constraints |
-|07| It should contain single colour or multiple colours ? | Multiple colours |  Constraints |
+|07| It should contain single color or multiple colors ? | Multiple colors |  Constraints |
 |08| How much machine can cost ? | Try to make it within Rs.4000| Constraints |
 |09| How much patterns you want for a minute ? | One pattern for one minute| Constraints |
-|10| It should indicate the user after the pattern has drawn ? | Yes Please | Objectuve |
-
+|10| It should indicate the user after the pattern has drawn ? | Yes Please | Function |
+|11| What should be the dimensions of the bot ? | compact as possible | objective |
 # PROBLEM DEFINITION 
 
  To design a semi-automatic pattern drawing bot, which is able to draw multiple patterns on sticky paper, it should be light weight and portable . Cost of the machine should not exceed 4000 Rs. It should be about 3 cubic meter. And it should be weightless  . The machine should hold paper and should be able to draw one pattern per minute and should indicate the user after the pattern has been drawn.
@@ -26,6 +26,11 @@ In an art and craft supply store , there is need for a machine which can draw mu
   Identifying the clients Objectives
 
   1. The Bot should be Semi-automatic.
-  2. The Bot should be able to write alphabets.
-  3. 
-  4. 
+  2. The Bot should be user friendly.
+  3. The Bot should be portable.
+  4. The Bot dimensions should be compact as possible.
+  
+PROBLEM DEFNITION 1:
+   
+  Design a semiautomatic multiple pattern and portable drawing bot and 
+  that bot should be user friendly with compact as possible in dimensions. 
