@@ -15,7 +15,7 @@ In an art and craft supply store , there is need for a machine which can draw mu
 |06| It should draw a single pattern or multiple pattern ? | Multiple patterns | Constraints |
 |07| It should contain single color or multiple colors ? | Multiple colors |  Constraints |
 |08| How much machine can cost ? | Try to make it within Rs.4000| Constraints |
-|09| How much patterns you want for a minute ? | One pattern for one minute| Constraints |
+|09| How much patterns you want for a minute ? | Two pattern for one minute| Constraints |
 |10| It should indicate the user after the pattern has drawn ? | Yes Please | Function |
 |11| What should be the dimensions of the bot ? | compact as possible | objective |
 # PROBLEM DEFINITION 
@@ -34,3 +34,16 @@ PROBLEM DEFNITION 1:
    
   Design a semiautomatic multiple pattern and portable drawing bot and 
   that bot should be user friendly with compact as possible in dimensions. 
+ 
+IDENTIY CONSTRAINTS
+ 
+  1. The bot size and weight should be within 3 cubic meter and 2KG respecively .
+  2. The bot should draw two patterns per minute
+  3. The bot should use in multiple colors
+  4. The bot budget should be within 4000RS.
+  5. The bot should run on battery
+
+
+PROBLEM DEFNITION 2:
+
+  The weight of the bot should be within 2KG with size of 3 cubic meter , which can draw multiple patterns in Multiple colors and its budget should be within 4000 RS. 
